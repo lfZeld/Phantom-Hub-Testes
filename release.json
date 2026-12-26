@@ -1,7 +1,7 @@
 {
-  "version": "v304",
+  "version": "v305",
   "changes": [
-    "Selo NEW vermelho animado na aba Logs.",
-    "O selo desaparece ao abrir os Logs e volta em novas atualizações."
+    "Aba Logs Update fixada no rodapé, separada das outras opções.",
+    "Selo NEW vermelho com efeito suave de brilho."
   ]
 }
