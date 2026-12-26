@@ -1,7 +1,7 @@
 {
-  "version": "v305",
+  "version": "v308",
   "changes": [
-    "Aba Logs Update fixada no rodapé, separada das outras opções.",
-    "Selo NEW vermelho com efeito suave de brilho."
+    "Notificação automática quando uma nova versão estiver disponível.",
+    "Consulta das novidades da atualização mais recente, sem precisar reiniciar o hub."
   ]
 }
