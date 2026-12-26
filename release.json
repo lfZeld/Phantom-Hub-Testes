@@ -1,8 +1,7 @@
 {
-  "version": "v303",
+  "version": "v304",
   "changes": [
-    "Nova aba de Logs com as novidades da versão.",
-    "Aviso de atualização disponível em segundo plano.",
-    "Lista de novidades substituída a cada nova versão."
+    "Selo NEW vermelho animado na aba Logs.",
+    "O selo desaparece ao abrir os Logs e volta em novas atualizações."
   ]
 }
