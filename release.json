@@ -1,7 +1,6 @@
 {
-  "version": "v308",
+  "version": "v309",
   "changes": [
-    "Notificação automática quando uma nova versão estiver disponível.",
-    "Consulta das novidades da atualização mais recente, sem precisar reiniciar o hub."
+    "Pesquisa instantânea de opções com navegação direta até a aba correspondente."
   ]
 }
