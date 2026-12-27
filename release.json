@@ -1,9 +1,9 @@
 {
-  "version": "v342",
-  "commit": "14387b1b3590899b5f8319366ab6a882c4acd19c",
+  "version": "v343",
+  "commit": "1ecfdbce1228161b3951db3b52e7cbeed1715bb0",
   "changes": [
-    "Prediction: transicao visual do circulo novamente continua, inspirada na v324 principal e independente do FPS.",
-    "A visualizacao deixa de saltar instantaneamente em mudancas comuns de direcao.",
-    "O calculo do ponto, validacoes, cooldown, alcance, altura e Predict Manual de 0.5 continuam iguais a v341."
+    "Auto Detect: circulo de caminhada inicia a 6 studs e aumenta suavemente ate 8.",
+    "Mudancas de direcao reiniciam a previa visual sem interpolar atraves do personagem.",
+    "Confirmacao de movimento, validacao de terreno, alcance, altura, cooldown e Predict Manual mantidos."
   ]
 }
