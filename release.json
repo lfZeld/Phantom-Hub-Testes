@@ -1,10 +1,10 @@
 {
-  "version": "v328",
-  "commit": "47c3b293000e0819e82a75b877fc7f7f20087417",
+  "version": "v329",
+  "commit": "1ae64aee847d62811604555c2203676bd14e7744",
   "changes": [
-    "Auto Pincel: salto parado continua mirando embaixo; salto em movimento calcula a aterrissagem pela velocidade e gravidade.",
-    "Previsao de pouso revalidada antes da colocacao, sem distancia minima forcada.",
-    "Respeita piso continuo, alcance, altura e obstaculos no caminho.",
-    "Modo manual, detecao de retorno das Backrooms e respawn preservados."
+    "Auto Pincel: nova deteccao a cada retorno do portal, mesmo quando o personagem reutiliza a mesma instancia.",
+    "Limpeza do cache de altura e movimento ao sair e retornar ao alcance.",
+    "Correcao de estado de salto e respostas antigas em retornos sucessivos.",
+    "Prediction de pouso, modo manual, altura e cooldown preservados."
   ]
 }
