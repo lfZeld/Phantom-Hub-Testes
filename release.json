@@ -1,10 +1,10 @@
 {
-  "version": "v336",
-  "commit": "ca7d5f4e1db3236db1481f2c89b27adeb7365b27",
+  "version": "v337",
+  "commit": "289db2ee682bc39321aff091319baca180f0a829",
   "changes": [
-    "Auto Pincel: circulo de prediction avanca progressivamente a frente do personagem.",
-    "Suavizacao da distancia da previa e reinicio ao mudar de direcao.",
-    "Amostras vazias curtas de replicacao nao apagam a previa, sem confirmar colocacao.",
-    "Deteccao de pulos, emotes, portal e limites anteriores preservados."
+    "Auto Pincel: progressao visual da previa 40% mais rapida.",
+    "Suavizacao do circulo de caminhada independente do FPS, com limite de atraso visual.",
+    "Centro e borda sincronizados; offsets dos 24 segmentos calculados uma vez.",
+    "Validacao de colocacao, cooldown, pulos e emotes preservados."
   ]
 }
