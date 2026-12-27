@@ -1,9 +1,10 @@
 {
-  "version": "v324",
-  "commit": "e14ea3a7e11df4212601403560e0ed08e665ffdc",
+  "version": "v326",
+  "commit": "fad8a4e685cd438a463599eb09fd13480f3cbf6e",
   "changes": [
-    "Tamanho padrão da janela fixado em 790 × 510 no PC; em telas menores, ajuste automático ao espaço disponível.",
-    "Trocar de aba não altera mais as dimensões ou o posicionamento da janela.",
-    "Sliders e redimensionamento manual continuam funcionando e são respeitados ao navegar."
+    "Auto Pincel: Auto-detect no ar mira diretamente abaixo do personagem, sem adiantar o ponto.",
+    "Deteccao de retorno das Backrooms, respawn e troca de personagem melhorada.",
+    "Limite de altura mantido para pisos e voo, sem bloquear saltos curtos.",
+    "Marcador acompanha o ponto embaixo do alvo; sem deslocamento lateral quando nao ha espaco."
   ]
 }
