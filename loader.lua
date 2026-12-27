@@ -1,30 +1,11 @@
--- Phantom Hub | Testes (loader sem registro)
-local function removerJanelaLegada()
-    local p = game:GetService("Players").LocalPlayer
-    local pg = p and p:FindFirstChildOfClass("PlayerGui")
-    if not pg then return end
-    for _, child in ipairs(pg:GetChildren()) do
-        if child.Name == "PhantomMonitorConsent" then child:Destroy() end
-    end
-end
-
-pcall(removerJanelaLegada)
-task.spawn(function()
-    -- Limpeza limitada de janelas atrasadas de uma execucao antiga.
-    for _ = 1, 20 do
-        pcall(removerJanelaLegada)
-        task.wait(0.5)
-    end
-end)
-
 -- Phantom Hub (Loader)
 -- Load the published, immutable release commit before any fallback.
 local HttpService = game:GetService("HttpService")
 local repo = "lfZeld/Phantom-Hub-Testes"
 local raw = "https://raw.githubusercontent.com/" .. repo .. "/"
 local file = "/Phantom_Hub_Testes_Ofuscado.lua"
-local fallback = "75926092c86f9b28dd6a518c4396cd855ea71215"
-local fallbackVersion = 341
+local fallback = "14387b1b3590899b5f8319366ab6a882c4acd19c"
+local fallbackVersion = 342
 
 local function nonce()
     return HttpService:GenerateGUID(false)
@@ -66,7 +47,6 @@ for attempt = 1, 6 do
     if ok then
         print("[Phantom Hub] Carregando " .. version .. " (" .. ref:sub(1, 8) .. ")")
         local ran, err = pcall(chunk)
-        if ran then pcall(removerJanelaLegada) end
         if not ran then warn("[Phantom Hub] Falha de inicializacao: " .. tostring(err)) end
         return
     end
