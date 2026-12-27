@@ -2,8 +2,8 @@
   "version": "v344",
   "commit": "7dd8218725e9c7ee6eff83539572f5793bd5cb93",
   "changes": [
-    "Prediction: restaurada a projecao direta da caminhada da v324, com o limite de 6 a 8 studs da versao de testes.",
-    "Marcador: restaurada a interpolacao original da principal; removida a progressao artificial da v343.",
-    "Altura, saltos, retorno do portal, confirmacao de movimento, alcance, cooldown e validacoes atuais preservados."
+    "Auto Pincel: previsão de movimento aprimorada.",
+    "Círculo de previsão com movimentação mais suave.",
+    "Mantidas as correções de altura, pulos e retorno do portal."
   ]
 }
