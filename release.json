@@ -1,10 +1,10 @@
 {
-  "version": "v332",
-  "commit": "2bead8a4ce465ff27305a10cecb8a26e4b964f6b",
+  "version": "v333",
+  "commit": "03ed4880e1fa2246db0e3c42060edf22ec8b5549",
   "changes": [
-    "Auto Pincel: cooldown adicional da caminhada separado do retorno de portal e dos saltos.",
-    "Retorno usa o cooldown configurado; nao herda o intervalo maior da caminhada.",
-    "Prediction de caminhada da v331, deteccao do portal e modo manual preservados.",
-    "Recusa explicita do servidor continua sujeita a espera e nao aumenta distancia de previsao."
+    "Auto Pincel: limpeza de tentativas pendentes a cada novo retorno ou salto.",
+    "Cooldown de salto inicia no envio efetivo; recusas do servidor continuam respeitadas.",
+    "Marcador verde agora indica disponibilidade local, considerando altura, alcance e cooldown.",
+    "Prediction e limites anteriores preservados; logs de tentativas pendentes e erros melhorados."
   ]
 }
