@@ -1,8 +1,7 @@
 {
-  "version": "v345",
-  "commit": "63bfe473a399ad476678f30427c37f12870e97ea",
+  "version": "v346",
+  "commit": "8228212a795a9e9f3f33f31f7b4c96b174efd6ec",
   "changes": [
-    "Auto Pincel: previsão mais rápida conforme a velocidade do jogador.",
-    "Círculo mais responsivo ao acompanhar mudanças de direção."
+    "Auto Pincel: ajuste da distância inicial da previsão para 6,5 studs."
   ]
 }
