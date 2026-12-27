@@ -1,10 +1,10 @@
 {
-  "version": "v338",
-  "commit": "87d40454d2a45becdd8c616baece719f64f38fb3",
+  "version": "v339",
+  "commit": "43b1b9eab399d7360d25d1063ab3a51080fd3765",
   "changes": [
-    "Auto Pincel: continuidade da previa na mesma direcao, sem recuo por variacao momentanea de velocidade.",
-    "Confirmacao de caminhada preservada em pequenas pausas de replicacao com movimento recente e direcao coerente.",
-    "Diagnostico de marcador amarelo no console: alcance, terreno, cooldown ou confirmacao.",
-    "Reinicio em viradas e paradas; limites de distancia, cooldown e deteccao de pulos/emotes preservados."
+    "Auto Pincel: limite de altura real para voo sustentado, veiculos e emotes suspensos.",
+    "Tolerancia temporaria de altura reservada para salto fisico observado ou retorno em queda.",
+    "Filtro de altura compartilhado na selecao, marcador e validacao final.",
+    "Limites de alcance, suavizacao e cooldown anteriores preservados."
   ]
 }
