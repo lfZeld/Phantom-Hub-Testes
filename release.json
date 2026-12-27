@@ -1,9 +1,9 @@
 {
-  "version": "v343",
-  "commit": "1ecfdbce1228161b3951db3b52e7cbeed1715bb0",
+  "version": "v344",
+  "commit": "7dd8218725e9c7ee6eff83539572f5793bd5cb93",
   "changes": [
-    "Auto Detect: circulo de caminhada inicia a 6 studs e aumenta suavemente ate 8.",
-    "Mudancas de direcao reiniciam a previa visual sem interpolar atraves do personagem.",
-    "Confirmacao de movimento, validacao de terreno, alcance, altura, cooldown e Predict Manual mantidos."
+    "Prediction: restaurada a projecao direta da caminhada da v324, com o limite de 6 a 8 studs da versao de testes.",
+    "Marcador: restaurada a interpolacao original da principal; removida a progressao artificial da v343.",
+    "Altura, saltos, retorno do portal, confirmacao de movimento, alcance, cooldown e validacoes atuais preservados."
   ]
 }
