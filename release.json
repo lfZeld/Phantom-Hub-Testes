@@ -1,10 +1,10 @@
 {
-  "version": "v335",
-  "commit": "726b18fc76b446a379afd1d0dc50fbf3fab7d32f",
+  "version": "v336",
+  "commit": "ca7d5f4e1db3236db1481f2c89b27adeb7365b27",
   "changes": [
-    "Auto Pincel: previa do circulo antes da confirmacao de caminhada, sem antecipar colocacao indevida.",
-    "Prediction de caminhada: invalida direcao anterior em viradas bruscas e confirma deslocamento real.",
-    "Confirmacao adaptativa de movimento rapido e consistente: 180 ms, mantendo o minimo de deslocamento.",
-    "Marcador indica cooldown e confirmacao de direcao; pulos, emotes, altura e limites preservados."
+    "Auto Pincel: circulo de prediction avanca progressivamente a frente do personagem.",
+    "Suavizacao da distancia da previa e reinicio ao mudar de direcao.",
+    "Amostras vazias curtas de replicacao nao apagam a previa, sem confirmar colocacao.",
+    "Deteccao de pulos, emotes, portal e limites anteriores preservados."
   ]
 }
