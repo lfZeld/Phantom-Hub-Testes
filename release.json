@@ -1,10 +1,9 @@
 {
-  "version": "v340",
-  "commit": "acdb13dc9875973eb11acec9aa8b371b99a98a60",
+  "version": "v341",
+  "commit": "75926092c86f9b28dd6a518c4396cd855ea71215",
   "changes": [
-    "Auto Pincel: leitura de apoio lateral em pisos com frestas, como pontes, para evitar confundir caminhada com salto.",
-    "Classificacao de movimento compartilhada entre marcador e validacao final.",
-    "Previa amarela continua a frente em frestas sem superficie valida, sem autorizar colocacao.",
-    "Limite de altura da v339 e validacoes de terreno, alcance e cooldown preservados."
+    "Auto Pincel Manual: slider Predict de 1.5 a 30 studs, com incrementos de 0.5.",
+    "Configuracoes salvas do Predict ajustadas a incrementos de 0.5.",
+    "Auto Detect, altura, alcance e cooldown da v340 preservados."
   ]
 }
