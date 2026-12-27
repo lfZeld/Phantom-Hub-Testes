@@ -1,10 +1,10 @@
 {
-  "version": "v333",
-  "commit": "03ed4880e1fa2246db0e3c42060edf22ec8b5549",
+  "version": "v334",
+  "commit": "e580187e5bfc0ffa448451332b3526f814852131",
   "changes": [
-    "Auto Pincel: limpeza de tentativas pendentes a cada novo retorno ou salto.",
-    "Cooldown de salto inicia no envio efetivo; recusas do servidor continuam respeitadas.",
-    "Marcador verde agora indica disponibilidade local, considerando altura, alcance e cooldown.",
-    "Prediction e limites anteriores preservados; logs de tentativas pendentes e erros melhorados."
+    "Auto Pincel: deteccao de suspensao visual do avatar em emotes, inclusive sem deslocamento do root.",
+    "Projeta verticalmente emotes suspensos; exige elevacao sustentada do corpo para diferenciar movimentos curtos.",
+    "Prediction de saltos, altura, alcance e cooldown da v333 preservados.",
+    "Compatibilidade com rigs R6 e R15 na deteccao visual."
   ]
 }
