@@ -1,10 +1,10 @@
 {
-  "version": "v334",
-  "commit": "e580187e5bfc0ffa448451332b3526f814852131",
+  "version": "v335",
+  "commit": "726b18fc76b446a379afd1d0dc50fbf3fab7d32f",
   "changes": [
-    "Auto Pincel: deteccao de suspensao visual do avatar em emotes, inclusive sem deslocamento do root.",
-    "Projeta verticalmente emotes suspensos; exige elevacao sustentada do corpo para diferenciar movimentos curtos.",
-    "Prediction de saltos, altura, alcance e cooldown da v333 preservados.",
-    "Compatibilidade com rigs R6 e R15 na deteccao visual."
+    "Auto Pincel: previa do circulo antes da confirmacao de caminhada, sem antecipar colocacao indevida.",
+    "Prediction de caminhada: invalida direcao anterior em viradas bruscas e confirma deslocamento real.",
+    "Confirmacao adaptativa de movimento rapido e consistente: 180 ms, mantendo o minimo de deslocamento.",
+    "Marcador indica cooldown e confirmacao de direcao; pulos, emotes, altura e limites preservados."
   ]
 }
