@@ -1,9 +1,8 @@
 {
-  "version": "v344",
-  "commit": "7dd8218725e9c7ee6eff83539572f5793bd5cb93",
+  "version": "v345",
+  "commit": "63bfe473a399ad476678f30427c37f12870e97ea",
   "changes": [
-    "Auto Pincel: previsão de movimento aprimorada.",
-    "Círculo de previsão com movimentação mais suave.",
-    "Mantidas as correções de altura, pulos e retorno do portal."
+    "Auto Pincel: previsão mais rápida conforme a velocidade do jogador.",
+    "Círculo mais responsivo ao acompanhar mudanças de direção."
   ]
 }
