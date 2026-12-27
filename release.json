@@ -1,10 +1,10 @@
 {
-  "version": "v339",
-  "commit": "43b1b9eab399d7360d25d1063ab3a51080fd3765",
+  "version": "v340",
+  "commit": "acdb13dc9875973eb11acec9aa8b371b99a98a60",
   "changes": [
-    "Auto Pincel: limite de altura real para voo sustentado, veiculos e emotes suspensos.",
-    "Tolerancia temporaria de altura reservada para salto fisico observado ou retorno em queda.",
-    "Filtro de altura compartilhado na selecao, marcador e validacao final.",
-    "Limites de alcance, suavizacao e cooldown anteriores preservados."
+    "Auto Pincel: leitura de apoio lateral em pisos com frestas, como pontes, para evitar confundir caminhada com salto.",
+    "Classificacao de movimento compartilhada entre marcador e validacao final.",
+    "Previa amarela continua a frente em frestas sem superficie valida, sem autorizar colocacao.",
+    "Limite de altura da v339 e validacoes de terreno, alcance e cooldown preservados."
   ]
 }
