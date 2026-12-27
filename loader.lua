@@ -23,8 +23,8 @@ local HttpService = game:GetService("HttpService")
 local repo = "lfZeld/Phantom-Hub-Testes"
 local raw = "https://raw.githubusercontent.com/" .. repo .. "/"
 local file = "/Phantom_Hub_Testes_Ofuscado.lua"
-local fallback = "03ed4880e1fa2246db0e3c42060edf22ec8b5549"
-local fallbackVersion = 333
+local fallback = "e580187e5bfc0ffa448451332b3526f814852131"
+local fallbackVersion = 334
 
 local function nonce()
     return HttpService:GenerateGUID(false)
