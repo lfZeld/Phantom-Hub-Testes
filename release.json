@@ -1,10 +1,10 @@
 {
-  "version": "v331",
-  "commit": "ce360b7d307f5e55548759117cc69db48909bf66",
+  "version": "v332",
+  "commit": "2bead8a4ce465ff27305a10cecb8a26e4b964f6b",
   "changes": [
-    "Auto Pincel: prediction de caminhada baseado na velocidade real, limitado a 4-8 studs.",
-    "Validacao de obstaculos no caminho; sem desvio lateral automatico quando nao ha piso valido.",
-    "Recusas do servidor nao aumentam a distancia de previsao; intervalo conservador entre tentativas no Auto-detect.",
-    "Prediction de salto, retorno do portal e modo manual preservados."
+    "Auto Pincel: cooldown adicional da caminhada separado do retorno de portal e dos saltos.",
+    "Retorno usa o cooldown configurado; nao herda o intervalo maior da caminhada.",
+    "Prediction de caminhada da v331, deteccao do portal e modo manual preservados.",
+    "Recusa explicita do servidor continua sujeita a espera e nao aumenta distancia de previsao."
   ]
 }
