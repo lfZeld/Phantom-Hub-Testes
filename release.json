@@ -1,10 +1,10 @@
 {
-  "version": "v329",
-  "commit": "1ae64aee847d62811604555c2203676bd14e7744",
+  "version": "v330",
+  "commit": "ee1745e9572a27a0d43b510e07c2c6f75ba9aa56",
   "changes": [
-    "Auto Pincel: nova deteccao a cada retorno do portal, mesmo quando o personagem reutiliza a mesma instancia.",
-    "Limpeza do cache de altura e movimento ao sair e retornar ao alcance.",
-    "Correcao de estado de salto e respostas antigas em retornos sucessivos.",
-    "Prediction de pouso, modo manual, altura e cooldown preservados."
+    "Auto Pincel: confirmacao da direcao real de caminhada antes de pintar.",
+    "Passos curtos e paradas cancelam a previsao; mudancas bruscas reiniciam a deteccao.",
+    "Revalidacao do alinhamento no instante da colocacao, sem ponto antigo atras ou de lado.",
+    "Previsao de saltos, retorno do portal e modo manual preservados."
   ]
 }
