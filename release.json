@@ -1,7 +1,7 @@
 {
-  "version": "v349",
-  "commit": "5a9066890e5196db83190a130a0c1a85e4fc4fb2",
+  "version": "v350",
+  "commit": "b777f1b3ad9256b7076b099bdb15969ec52f2107",
   "changes": [
-    "Auto Pincel: previsão mais responsiva durante a caminhada e círculo mais suave."
+    "Auto Pincel: ajustes na transição entre caminhada e salto e na prévia durante mudanças de direção."
   ]
 }
