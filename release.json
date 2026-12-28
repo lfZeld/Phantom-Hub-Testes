@@ -1,7 +1,7 @@
 {
-  "version": "v348",
-  "commit": "7d4fc1a175253f5681507b5aabcc70e19714a9b6",
+  "version": "v349",
+  "commit": "5a9066890e5196db83190a130a0c1a85e4fc4fb2",
   "changes": [
-    "Auto Pincel: novos diagnósticos para identificar atrasos na detecção e colocação."
+    "Auto Pincel: previsão mais responsiva durante a caminhada e círculo mais suave."
   ]
 }
