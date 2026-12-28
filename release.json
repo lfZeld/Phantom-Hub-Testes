@@ -1,8 +1,7 @@
 {
-  "version": "v347",
-  "commit": "ec4b3c0f0322cd82369d40dd79b35e68cbabc268",
+  "version": "v348",
+  "commit": "7d4fc1a175253f5681507b5aabcc70e19714a9b6",
   "changes": [
-    "Auto Pincel: prioridade para jogadores que acabaram de retornar pelo portal.",
-    "Melhor seleção de alvo quando há outros jogadores passando por perto."
+    "Auto Pincel: novos diagnósticos para identificar atrasos na detecção e colocação."
   ]
 }
