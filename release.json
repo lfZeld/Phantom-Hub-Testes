@@ -1,7 +1,7 @@
 {
-  "version": "v350",
-  "commit": "b777f1b3ad9256b7076b099bdb15969ec52f2107",
+  "version": "v351",
+  "commit": "85f28998989941ecb595adf953f5415cb402b7f6",
   "changes": [
-    "Auto Pincel: ajustes na transição entre caminhada e salto e na prévia durante mudanças de direção."
+    "Configurações: botão Set Auto Load movido para baixo do Auto Save."
   ]
 }
