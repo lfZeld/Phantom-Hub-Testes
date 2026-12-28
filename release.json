@@ -1,7 +1,8 @@
 {
-  "version": "v346",
-  "commit": "8228212a795a9e9f3f33f31f7b4c96b174efd6ec",
+  "version": "v347",
+  "commit": "ec4b3c0f0322cd82369d40dd79b35e68cbabc268",
   "changes": [
-    "Auto Pincel: ajuste da distância inicial da previsão para 6,5 studs."
+    "Auto Pincel: prioridade para jogadores que acabaram de retornar pelo portal.",
+    "Melhor seleção de alvo quando há outros jogadores passando por perto."
   ]
 }
