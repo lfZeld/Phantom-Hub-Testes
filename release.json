@@ -1,7 +1,7 @@
 {
-  "version": "v356",
-  "commit": "071797d8d8c2109b4cc10bf4e6449bff33544e83",
+  "version": "v357",
+  "commit": "74528624cef507ce577d1ac6116f33f20a4058d0",
   "changes": [
-    "Auto Pincel: círculo com avanço visual ainda mais rápido."
+    "Auto Pincel: diagnósticos mais detalhados dos bloqueios de terreno durante a caminhada."
   ]
 }
