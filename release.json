@@ -1,7 +1,7 @@
 {
-  "version": "v361",
-  "commit": "06f4d8b34ecc0f9b5f7b6ff271ad52aeb1595cc7",
+  "version": "v362",
+  "commit": "f6d7d7056e548f6520bbf07ab3bb477b235c8cb0",
   "changes": [
-    "Auto Pincel: estimativa de velocidade de caminhada mais consistente, com atualização quando a direção muda."
+    "Auto Pincel: diagnóstico separado das etapas de validação e resposta do servidor, sem alterar a previsão."
   ]
 }
