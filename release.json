@@ -1,7 +1,7 @@
 {
-  "version": "v358",
-  "commit": "75da3be7b124c397e95ca160e42daaa54eb83a0d",
+  "version": "v359",
+  "commit": "a058156a2096063161c29f850f314d0e89117bd2",
   "changes": [
-    "Auto Pincel: validação mais precisa das junções de piso durante a caminhada."
+    "Auto Pincel: leitura consistente da colisão real do caminho e diagnóstico mais claro de desníveis."
   ]
 }
