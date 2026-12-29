@@ -1,7 +1,7 @@
 {
-  "version": "v359",
-  "commit": "a058156a2096063161c29f850f314d0e89117bd2",
+  "version": "v360",
+  "commit": "c08b467c80bb4d51265838e90e6b9cf4b902028e",
   "changes": [
-    "Auto Pincel: leitura consistente da colisão real do caminho e diagnóstico mais claro de desníveis."
+    "Restauração da lógica do backup estável Predict Portal."
   ]
 }
