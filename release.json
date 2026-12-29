@@ -1,7 +1,7 @@
 {
-  "version": "v362",
-  "commit": "f6d7d7056e548f6520bbf07ab3bb477b235c8cb0",
+  "version": "v363",
+  "commit": "bf6d62befc7caf31ffc787a750629ef0aef84b51",
   "changes": [
-    "Auto Pincel: diagnóstico separado das etapas de validação e resposta do servidor, sem alterar a previsão."
+    "Auto Pincel: cor de caminhada baseada no encaixe do terreno, sem alterar a validação real."
   ]
 }
