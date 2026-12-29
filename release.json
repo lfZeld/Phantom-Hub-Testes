@@ -1,7 +1,7 @@
 {
-  "version": "v363",
-  "commit": "bf6d62befc7caf31ffc787a750629ef0aef84b51",
+  "version": "v364",
+  "commit": "b4541b6ec876ec3cebcfe83dda35846cdd07c19d",
   "changes": [
-    "Auto Pincel: cor de caminhada baseada no encaixe do terreno, sem alterar a validação real."
+    "Auto Pincel: círculo de alcance mais fino, contínuo e roxo, sem alterar a distância."
   ]
 }
