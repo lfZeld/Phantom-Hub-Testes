@@ -1,7 +1,7 @@
 {
-  "version": "v354",
-  "commit": "381cbc5302f3742c93757f5e1fd974deceb24512",
+  "version": "v355",
+  "commit": "db0f22a23be9b7e8ed051b94733ec092b124a3fe",
   "changes": [
-    "Auto Pincel: leitura mais precisa da superfície nas junções do piso."
+    "Auto Pincel: avanço visual do círculo mais rápido durante a caminhada."
   ]
 }
