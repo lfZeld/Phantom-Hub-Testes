@@ -1,7 +1,7 @@
 {
-  "version": "v353",
-  "commit": "4571c3e033ba1728e5e5d4e28d4c4f9e179a427c",
+  "version": "v354",
+  "commit": "381cbc5302f3742c93757f5e1fd974deceb24512",
   "changes": [
-    "Sistema de Update: verificação de novas atualizações mais rápida."
+    "Auto Pincel: leitura mais precisa da superfície nas junções do piso."
   ]
 }
