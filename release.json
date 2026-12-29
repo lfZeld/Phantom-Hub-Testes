@@ -1,7 +1,7 @@
 {
-  "version": "v357",
-  "commit": "74528624cef507ce577d1ac6116f33f20a4058d0",
+  "version": "v358",
+  "commit": "75da3be7b124c397e95ca160e42daaa54eb83a0d",
   "changes": [
-    "Auto Pincel: diagnósticos mais detalhados dos bloqueios de terreno durante a caminhada."
+    "Auto Pincel: validação mais precisa das junções de piso durante a caminhada."
   ]
 }
