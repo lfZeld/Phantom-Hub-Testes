@@ -1,7 +1,7 @@
 {
-  "version": "v364",
-  "commit": "b4541b6ec876ec3cebcfe83dda35846cdd07c19d",
+  "version": "v365",
+  "commit": "de6d082f13265cac2a0667db19c5e5326fcd9b37",
   "changes": [
-    "Auto Pincel: círculo de alcance mais fino, contínuo e roxo, sem alterar a distância."
+    "Auto Pincel: cálculo direto de caminhada baseado na v302, preservando salto, portal e validações."
   ]
 }
