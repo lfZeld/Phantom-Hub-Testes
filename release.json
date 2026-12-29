@@ -1,7 +1,7 @@
 {
-  "version": "v365",
-  "commit": "de6d082f13265cac2a0667db19c5e5326fcd9b37",
+  "version": "v366",
+  "commit": "d512bc1b3fb61b35dd04b0da99979073d8848a76",
   "changes": [
-    "Auto Pincel: cálculo direto de caminhada baseado na v302, preservando salto, portal e validações."
+    "Auto Pincel: slider de velocidade da progressão do Auto Predict, com valor salvo na CFG."
   ]
 }
