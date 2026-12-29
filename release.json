@@ -1,7 +1,7 @@
 {
-  "version": "v355",
-  "commit": "db0f22a23be9b7e8ed051b94733ec092b124a3fe",
+  "version": "v356",
+  "commit": "071797d8d8c2109b4cc10bf4e6449bff33544e83",
   "changes": [
-    "Auto Pincel: avanço visual do círculo mais rápido durante a caminhada."
+    "Auto Pincel: círculo com avanço visual ainda mais rápido."
   ]
 }
