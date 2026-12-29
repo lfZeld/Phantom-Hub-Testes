@@ -1,7 +1,7 @@
 {
-  "version": "v351",
-  "commit": "85f28998989941ecb595adf953f5415cb402b7f6",
+  "version": "v352",
+  "commit": "5ea70374b9f03ba66d4a150a59002bb750ea56b0",
   "changes": [
-    "Configurações: botão Set Auto Load movido para baixo do Auto Save."
+    "Auto Pincel: revisão da validação em junções do piso e mensagens de diagnóstico mais claras."
   ]
 }
