@@ -1,7 +1,7 @@
 {
-  "version": "v370",
-  "commit": "69d78ea0b8170275a3687dbbd772c1a50d904ce0",
+  "version": "v371",
+  "commit": "8196bca7937f6f2b937817d438e5475b9172ab24",
   "changes": [
-    "Auto Pincel: seleção manual de alvo com maior tolerância ao redor do cursor, mantendo seleção direta prioritária."
+    "Tela de boas-vindas: layout centralizado e correção ao fechar e reabrir o menu."
   ]
 }
