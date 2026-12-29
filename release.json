@@ -1,7 +1,7 @@
 {
-  "version": "v366",
-  "commit": "d512bc1b3fb61b35dd04b0da99979073d8848a76",
+  "version": "v367",
+  "commit": "4cfeb3baba68e09d34db31d25a18387900fa3148",
   "changes": [
-    "Auto Pincel: slider de velocidade da progressão do Auto Predict, com valor salvo na CFG."
+    "Auto Pincel: progressão de caminhada de 6,5 a 12 studs, com velocidade configurável e alcance real preservado."
   ]
 }
