@@ -1,7 +1,7 @@
 {
-  "version": "v368",
-  "commit": "daa14874fe819088891c762357f0b1f62fbf5ae0",
+  "version": "v369",
+  "commit": "521c9e8e6298e09eb1d49194e06a056a952d434f",
   "changes": [
-    "Auto Pincel: opção de limite da progressão Auto Predict de 6,5 a 12 studs, salva na CFG."
+    "Auto Pincel: opção de seleção de alvo com bind C configurável e destaque vermelho com símbolo de foco."
   ]
 }
