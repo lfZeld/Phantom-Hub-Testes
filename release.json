@@ -1,7 +1,7 @@
 {
-  "version": "v352",
-  "commit": "5ea70374b9f03ba66d4a150a59002bb750ea56b0",
+  "version": "v353",
+  "commit": "4571c3e033ba1728e5e5d4e28d4c4f9e179a427c",
   "changes": [
-    "Auto Pincel: revisão da validação em junções do piso e mensagens de diagnóstico mais claras."
+    "Sistema de Update: verificação de novas atualizações mais rápida."
   ]
 }
