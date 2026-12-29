@@ -1,7 +1,7 @@
 {
-  "version": "v360",
-  "commit": "c08b467c80bb4d51265838e90e6b9cf4b902028e",
+  "version": "v361",
+  "commit": "06f4d8b34ecc0f9b5f7b6ff271ad52aeb1595cc7",
   "changes": [
-    "Restauração da lógica do backup estável Predict Portal."
+    "Auto Pincel: estimativa de velocidade de caminhada mais consistente, com atualização quando a direção muda."
   ]
 }
