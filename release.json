@@ -1,7 +1,7 @@
 {
-  "version": "v377",
-  "commit": "70e8792b5b06ad32092fede6eeba9aa9e6102a4a",
+  "version": "v378",
+  "commit": "8c3a4bacdb550dd4ec321177dba4b7ca2cf32625",
   "changes": [
-    "Auto Pincel: diagnóstico de tempo, cache e motivos da validação de terreno."
+    "Auto Pincel: validação de continuidade entre peças do piso durante a caminhada."
   ]
 }
