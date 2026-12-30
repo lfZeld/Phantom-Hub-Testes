@@ -1,7 +1,7 @@
 {
-  "version": "v374",
-  "commit": "f37a8a93bac101e7d79fd472f1b2199fb20958fc",
+  "version": "v375",
+  "commit": "fec80a24924f8599e9aa6d1e1c1920fef5a513c6",
   "changes": [
-    "Configurações: Auto Save dos sliders e Target Bind do Auto Pincel corrigido."
+    "Auto Pincel: diagnóstico opcional de movimento e confirmação, com captura e cópia de logs."
   ]
 }
