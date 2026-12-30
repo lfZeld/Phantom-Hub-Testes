@@ -1,7 +1,7 @@
 {
-  "version": "v376",
-  "commit": "f1f07f23000eb84e46a0bf0ddc4d738187dae17a",
+  "version": "v377",
+  "commit": "70e8792b5b06ad32092fede6eeba9aa9e6102a4a",
   "changes": [
-    "Auto Pincel: marcador diferencia ponto pronto, espera e recusa do servidor."
+    "Auto Pincel: diagnóstico de tempo, cache e motivos da validação de terreno."
   ]
 }
